@@ -1,10 +1,11 @@
-# Caption It!  — Image Captioning with ResNet & Transformer
+# Image Captioning with ResNet & Transformer
 
 Automatically generate natural-language captions for images using a CNN encoder and Transformer decoder, trained on the Flickr8k dataset.
 
-Built as a deep learning course project at Tel Aviv University.
-
 ---
+## About the Project
+During the course Deep Learning, we implemented an image captioning project. The goal of this project was to work with 2 types of models and and understand the challenges of combining them into a bimodal system.
+
 
 ## Architecture
 
