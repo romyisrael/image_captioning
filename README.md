@@ -1,4 +1,4 @@
-# Caption It! 🖼️ — Image Captioning with ResNet & Transformer
+# Caption It!  — Image Captioning with ResNet & Transformer
 
 Automatically generate natural-language captions for images using a CNN encoder and Transformer decoder, trained on the Flickr8k dataset.
 
@@ -16,7 +16,7 @@ Image → ResNet50 (frozen) → Linear Projection → [B, 49, 512]
                                                         ↓
                                              Beam Search Decoding
                                                         ↓
-                                                   Caption ✏️
+                                                   Caption 
 ```
 
 - **Encoder**: Pre-trained ResNet50 backbone (frozen), last two layers removed, outputs 7×7×2048 spatial features projected to 512-dim
@@ -31,7 +31,7 @@ Image → ResNet50 (frozen) → Linear Projection → [B, 49, 512]
 |--------|-------|----------------------|
 | BLEU-1 | 0.354 | 0.50–0.65 |
 | BLEU-4 | 0.095 | 0.20–0.30 |
-| CIDEr  | 0.801 | 0.70–1.00 ✅ |
+| CIDEr  | 0.801 | 0.70–1.00 |
 
 The CIDEr score falls in the **good** range. BLEU scores are limited by the small dataset size (8K images) — a known constraint of Flickr8k vs. larger benchmarks like MS-COCO.
 
